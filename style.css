@@ -1,0 +1,120 @@
+/* Fondo con degradado beige → rosa */
+body {
+  margin: 0;
+  padding: 8px;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #c9c2a8, #d98a8a);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: #000;
+}
+
+/* "Hoja" blanca central */
+.page {
+  max-width: 740px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 10px 14px 20px;
+}
+
+/* Enlaces estilo años 2000 */
+a { color: #1a1aa6; }
+
+/* Cabecera */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 14px;
+}
+.logo { display: flex; align-items: center; gap: 6px; }
+.yahoo {
+  font-family: "Times New Roman", serif;
+  font-size: 34px;
+  font-weight: bold;
+  color: #d4001a;
+  letter-spacing: -1px;
+}
+.directory {
+  font-size: 13px;
+  font-weight: bold;
+  color: #1a3a8a;
+  line-height: 1.1;
+}
+.top nav { font-size: 13px; }
+
+/* Barra verde del título */
+.title-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #7fd8aa;
+  padding: 6px 8px;
+  margin-bottom: 6px;
+}
+.title-bar h1 { margin: 0; font-size: 18px; }
+.title-bar span { font-size: 13px; }
+
+/* Dos columnas con CSS Grid */
+.columns {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  gap: 6px;
+}
+
+/* Sidebar crema */
+.sidebar {
+  background: #f7f5df;
+  padding-bottom: 20px;
+}
+.sidebar p, .sidebar ul { padding: 0 8px; margin: 8px 0; }
+.sidebar ul { list-style: none; }
+.sidebar li::before { content: "· "; }
+.sidebar hr { margin: 20px 8px 0; border: 0; border-top: 1px solid #888; }
+
+/* Títulos de sección (los dos tonos de verde) */
+h2 {
+  margin: 0;
+  padding: 6px 8px;
+  font-size: 16px;
+  background: #b8e8d0;
+}
+
+.serif {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 15px;
+}
+
+.sidebar h2 { background: #7fd8aa; margin-top: 10px; }
+.sidebar h2:first-child { margin-top: 0; background: #b8e8d0; }
+.content h2 { margin-top: 8px; }
+.content h2:first-child { margin-top: 0; }
+.content p { margin: 10px 8px; }
+
+/* Sección Basics */
+.basics {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 8px;
+}
+.basics table { border-collapse: collapse; }
+.basics td { padding: 4px 4px; font-size: 14px; }
+.basics td:first-child { text-align: right; }
+.basics .id { color: #8a1a3a; font-weight: bold; }
+.basics img {
+  width: 135px;
+  border: 2px solid #1a1a8a;
+  display: block;
+}
+
+/* Links */
+.links-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.links-title a { font-size: 13px; font-weight: normal; }
+.links { list-style: none; padding: 0 8px; margin: 8px 0; }
+.links li { margin-bottom: 6px; }
+.links li::before { content: "· "; }
