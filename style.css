@@ -58,7 +58,7 @@ a { color: #1a1aa6; }
 /* Dos columnas con CSS Grid */
 .columns {
   display: grid;
-  grid-template-columns: 210px 1fr;
+  grid-template-columns: 210px minmax(0, 1fr);
   gap: 6px;
 }
 
@@ -118,3 +118,38 @@ h2 {
 .links { list-style: none; padding: 0 8px; margin: 8px 0; }
 .links li { margin-bottom: 6px; }
 .links li::before { content: "· "; }
+
+@media (max-width: 600px) {
+  .page { box-sizing: border-box; width: 100%; }
+
+  .top {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .top nav { line-height: 1.6; }
+
+  .title-bar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .title-bar h1 { overflow-wrap: anywhere; }
+
+  .columns { grid-template-columns: minmax(0, 1fr); }
+
+  .content { min-width: 0; }
+
+  .basics {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .basics table { max-width: 100%; }
+  .basics td { overflow-wrap: anywhere; }
+  .basics img { max-width: 100%; }
+
+  .links-title { flex-wrap: wrap; gap: 4px; }
+  .links a { overflow-wrap: anywhere; }
+}
